@@ -23,15 +23,14 @@ The goal is not to make prompt typing shorter. The goal is to make agent operati
 
 ## Layer Model
 
-Use Caps Lock as an AI layer key.
+Use Caps Lock as an AI chord key.
 
 ```text
 Caps Lock tap       -> Esc
-Caps Lock hold      -> AI Layer
-Caps Lock + key     -> AI command
+Caps Lock + key     -> AI command chord
 ```
 
-For the first prototype, most AI commands emit `Hyper + key`.
+For the current prototype, most AI chords emit `Hyper + key`.
 
 ```text
 Hyper = Command + Control + Option + Shift
@@ -42,46 +41,46 @@ This keeps the keyboard mapping stable while allowing the actual Antigravity beh
 ## Primary Keymap
 
 ```text
-AI Layer
+AI Chords
 
-Q: Ask selection/current file
-W: Explain why/design intent
-E: Implement current task
-R: Review artifact/diff
-T: Test relevant behavior
-Y: Plan before editing
-U: Undo/revert AI change
-I: Show task info/status
-O: Open current artifact
-P: Permissions/settings related action
+Caps + Q: Ask selection/current file
+Caps + W: Explain why/design intent
+Caps + E: Implement current task
+Caps + R: Review artifact/diff
+Caps + T: Test relevant behavior
+Caps + Y: Plan before editing
+Caps + U: Undo/revert AI change
+Caps + I: Show task info/status
+Caps + O: Open current artifact
+Caps + P: Permissions/settings related action
 
-A: Add context
-S: Search codebase
-D: Show/summarize diff
-F: Fix current issue
-G: Generate boilerplate/tests/docs
-H: Hold/pause agent
-J: Previous artifact/item
-K: Next artifact/item
-L: Logs/terminal output
-;: Open Antigravity settings
+Caps + A: Add context
+Caps + S: Search codebase
+Caps + D: Show/summarize diff
+Caps + F: Fix current issue
+Caps + G: Generate boilerplate/tests/docs
+Caps + H: Hold/pause agent
+Caps + J: Previous artifact/item
+Caps + K: Next artifact/item
+Caps + L: Logs/terminal output
+Caps + ;: Open Antigravity settings
 
-Z: Back/revert navigation
-X: Stop/cancel agent
-C: Copy selection as context
-V: Prompt template
-B: Build/verify
-N: New agent/task
-M: Toggle Agent Manager
-,: Less detail/autonomy
-.: More detail/autonomy
-/: Help/command reference
+Caps + Z: Back/revert navigation
+Caps + X: Stop/cancel agent
+Caps + C: Copy selection as context
+Caps + V: Prompt template
+Caps + B: Build/verify
+Caps + N: New agent/task
+Caps + M: Toggle Agent Manager
+Caps + ,: Less detail/autonomy
+Caps + .: More detail/autonomy
+Caps + /: Help/command reference
 
-Space: Send/continue
-Enter: Approve
-Delete: Reject/request changes
-Esc: Cancel/close
-Tab: Switch focus
+Caps + Space: Send/continue
+Caps + Enter: Approve
+Caps + Delete: Reject/request changes
+Caps + Esc: Cancel/close
+Caps + Tab: Switch focus
 ```
 
 ## MVP Bindings

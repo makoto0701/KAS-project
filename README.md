@@ -27,12 +27,11 @@ This repository currently contains a v0.1 software prototype:
 - Optional Hammerspoon prompt macros
 - A design document describing the keymap and open questions
 
-The prototype uses `Caps Lock` as an AI layer key:
+The prototype uses `Caps Lock` as an AI chord key:
 
 ```text
 Caps Lock tap       -> Esc
-Caps Lock hold      -> AI Layer
-Caps Lock + key     -> AI command
+Caps Lock + key     -> AI command chord
 ```
 
 For commands that are not direct Antigravity shortcuts, Karabiner emits `Hyper + key`.
@@ -75,19 +74,19 @@ hammerspoon/
 ## MVP Keymap
 
 ```text
-Caps tap             -> Esc
-Caps hold + M        -> Cmd + E, toggle Antigravity Editor / Agent Manager
-Caps hold + ;        -> Cmd + ,, open Antigravity settings
-Caps hold + Y        -> Hyper + Y, plan prompt
-Caps hold + R        -> Hyper + R, review prompt
-Caps hold + F        -> Hyper + F, fix prompt
-Caps hold + T        -> Hyper + T, test prompt
-Caps hold + D        -> Hyper + D, diff prompt
-Caps hold + A        -> Hyper + A, add context prompt
-Caps hold + X        -> Esc, stop/cancel current UI action
-Caps hold + Enter    -> Hyper + Enter, approve prompt
-Caps hold + Delete   -> Hyper + Delete, request changes prompt
-Caps hold + Space    -> Hyper + Space, continue prompt
+Caps tap           -> Esc
+Caps + M           -> Cmd + E, toggle Antigravity Editor / Agent Manager
+Caps + ;           -> Cmd + ,, open Antigravity settings
+Caps + Y           -> Hyper + Y, plan prompt
+Caps + R           -> Hyper + R, review prompt
+Caps + F           -> Hyper + F, fix prompt
+Caps + T           -> Hyper + T, test prompt
+Caps + D           -> Hyper + D, diff prompt
+Caps + A           -> Hyper + A, add context prompt
+Caps + X           -> Esc, stop/cancel current UI action
+Caps + Enter       -> Hyper + Enter, approve prompt
+Caps + Delete      -> Hyper + Delete, request changes prompt
+Caps + Space       -> Hyper + Space, continue prompt
 ```
 
 The detailed design is in [`docs/antigravity-ai-keymap-v0.1.md`](docs/antigravity-ai-keymap-v0.1.md).
@@ -119,7 +118,7 @@ Then reload Hammerspoon.
 ## Design Principles
 
 - Keep normal typing untouched.
-- Put agent controls behind a deliberate layer.
+- Put agent controls behind deliberate Caps Lock chords.
 - Make stop/cancel easy to reach.
 - Make approval and rejection explicit.
 - Separate keyboard firmware from app-specific prompt behavior.
@@ -179,12 +178,11 @@ KAS Project は、AIエージェントを長時間使いながら開発するソ
 - 任意で使える Hammerspoon プロンプトマクロ
 - キーマップと未解決の設計課題をまとめた設計ドキュメント
 
-プロトタイプでは、`Caps Lock` を AI レイヤーキーとして使います。
+プロトタイプでは、`Caps Lock` を AI 操作用の同時押しキーとして使います。
 
 ```text
 Caps Lock tap       -> Esc
-Caps Lock hold      -> AI Layer
-Caps Lock + key     -> AI command
+Caps Lock + key     -> AI command chord
 ```
 
 Antigravity の直接ショートカットではないコマンドについては、Karabiner が `Hyper + key` を送信します。
@@ -227,19 +225,19 @@ hammerspoon/
 ## MVP キーマップ
 
 ```text
-Caps tap             -> Esc
-Caps hold + M        -> Cmd + E, Antigravity の Editor / Agent Manager を切り替え
-Caps hold + ;        -> Cmd + ,, Antigravity 設定を開く
-Caps hold + Y        -> Hyper + Y, 計画作成プロンプト
-Caps hold + R        -> Hyper + R, レビュープロンプト
-Caps hold + F        -> Hyper + F, 修正プロンプト
-Caps hold + T        -> Hyper + T, テストプロンプト
-Caps hold + D        -> Hyper + D, diff 確認プロンプト
-Caps hold + A        -> Hyper + A, コンテキスト追加プロンプト
-Caps hold + X        -> Esc, 現在のUI操作を停止/キャンセル
-Caps hold + Enter    -> Hyper + Enter, 承認プロンプト
-Caps hold + Delete   -> Hyper + Delete, 修正依頼プロンプト
-Caps hold + Space    -> Hyper + Space, 続行プロンプト
+Caps tap           -> Esc
+Caps + M           -> Cmd + E, Antigravity の Editor / Agent Manager を切り替え
+Caps + ;           -> Cmd + ,, Antigravity 設定を開く
+Caps + Y           -> Hyper + Y, 計画作成プロンプト
+Caps + R           -> Hyper + R, レビュープロンプト
+Caps + F           -> Hyper + F, 修正プロンプト
+Caps + T           -> Hyper + T, テストプロンプト
+Caps + D           -> Hyper + D, diff 確認プロンプト
+Caps + A           -> Hyper + A, コンテキスト追加プロンプト
+Caps + X           -> Esc, 現在のUI操作を停止/キャンセル
+Caps + Enter       -> Hyper + Enter, 承認プロンプト
+Caps + Delete      -> Hyper + Delete, 修正依頼プロンプト
+Caps + Space       -> Hyper + Space, 続行プロンプト
 ```
 
 詳細な設計は [`docs/antigravity-ai-keymap-v0.1.md`](docs/antigravity-ai-keymap-v0.1.md) にあります。
@@ -271,7 +269,7 @@ dofile("/path/to/KAS-project/hammerspoon/antigravity_ai_layer.lua")
 ## 設計原則
 
 - 通常のタイピングは邪魔しない
-- エージェント操作は明示的なレイヤーの内側に置く
+- エージェント操作は明示的な Caps Lock 同時押しの内側に置く
 - 停止/キャンセルは押しやすくする
 - 承認と却下は明確な操作にする
 - キーボードファームウェアとアプリ固有のプロンプト挙動を分離する
